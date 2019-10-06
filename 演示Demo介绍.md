@@ -17,3 +17,7 @@
 #### API服务安装
 
 服务端的搭建详细[请点击查看](https://github.com/xuexiangjys/XHttpApi)
+
+#### APK使用
+
+运行完服务端后，需要获取服务端所在IP地址，然后打开演示Demo，点击第一项设置服务器地址后，方可使用。
