@@ -13,6 +13,8 @@
 
 其中`Code`、`Msg`、`Data`建议使用大写字母，当然使用小写字母也没有问题，否则无法解析成功。
 
+***【注意】这里`Code`为0才代表请求成功，如果你的Code码不是0代表成功，你可以使用`XHttpSDK.setSuccessCode`设置代表成功的值。***
+
 [默认的请求响应实体](https://github.com/xuexiangjys/XHttp2/blob/master/xhttp2-lib/src/main/java/com/xuexiang/xhttp2/model/ApiResult.java)
 
 ## 自定义Response的规范格式
